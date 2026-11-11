@@ -1,0 +1,692 @@
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:00:00:00, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:00:01:05, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:00:01:14, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:00:04:04, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:00:04:13, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:00:07:17, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:00:10:21, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:00:11:20, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:00:11:22, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:00:15:11, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:00:16:07, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:00:16:15, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:00:18:19, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:00:19:14, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:00:21:01, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:00:24:14, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:00:27:11, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:00:29:20, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:00:32:06, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:00:32:17, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:00:34:22, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:00:40:03, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:00:42:17, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:00:43:05, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:00:45:05, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:00:50:08, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:03:30:21, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:03:36:00, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:03:36:08, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:03:42:06, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:03:42:13, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:03:42:20, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:03:45:04, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:03:46:23, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:03:47:14, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:03:47:19, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:03:49:22, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:03:51:08, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:03:58:08, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:03:59:19, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:04:00:14, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:04:02:21, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:04:06:02, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:04:16:17, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:04:18:08, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:04:22:18, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:04:26:14, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:04:28:11, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:04:30:17, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:04:32:17, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:04:33:10, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:04:33:21, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:04:35:09, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:04:36:19, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:04:38:22, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:04:39:03, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:04:39:12, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:04:40:10, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:04:43:21, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:04:47:17, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:04:50:17, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:04:55:10, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:04:55:18, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:04:58:12, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:04:59:08, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:04:59:18, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:05:00:16, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:05:00:22, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:05:01:09, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:05:04:20, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:05:04:22, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:05:05:24, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:05:09:06, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:05:09:20, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:05:11:17, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:05:13:03, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:05:15:11, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:05:16:03, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:05:17:05, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:05:17:17, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:05:22:24, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:05:28:06, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:05:32:20, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:05:33:00, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:05:33:19, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:05:35:23, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:05:41:05, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:05:50:15, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:05:53:10, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:05:55:13, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:05:55:23, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:05:57:02, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:05:59:02, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:05:59:14, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:06:03:00, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:06:06:17, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:06:08:20, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:11:02:18, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:11:04:17, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:11:05:23, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:11:08:16, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:11:11:07, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:11:11:21, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:11:13:18, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:11:16:14, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:11:16:16, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:11:21:11, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:11:24:19, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:11:28:10, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:11:33:09, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:11:35:07, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:11:41:24, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:11:47:14, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:11:48:07, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:11:50:04, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:11:56:05, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:12:02:07, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:12:06:20, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:12:08:06, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:12:10:24, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:13:49:04, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:13:51:07, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:13:55:00, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:14:01:23, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:14:02:13, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:14:04:15, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:14:05:18, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:14:05:20, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:14:12:09, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:14:16:18, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:14:16:20, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:14:22:05, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:14:22:16, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:14:25:05, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:14:25:23, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:14:31:24, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:14:32:04, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:18:15:22, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:18:18:05, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:18:18:16, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:18:20:08, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:18:26:02, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:18:28:03, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:18:29:19, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:18:29:24, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:18:30:09, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:18:31:08, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:18:36:16, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:18:37:14, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:18:44:05, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:18:45:01, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:18:45:07, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:18:45:18, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:18:48:11, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:18:52:06, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:18:53:01, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:18:57:11, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:19:03:00, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:19:03:01, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:19:07:15, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:19:07:17, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:19:09:07, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:19:09:20, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:19:12:10, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:19:12:22, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:19:16:18, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:19:16:22, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:19:18:09, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:19:46:02, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:19:50:17, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:19:50:19, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:19:51:19, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:19:57:11, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:20:03:14, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:20:03:19, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:20:06:17, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:20:10:06, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:20:10:08, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:20:11:21, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:20:13:12, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:20:14:15, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:20:15:08, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:20:16:22, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:20:18:14, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:20:23:01, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:20:23:02, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:20:34:10, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:20:40:04, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:20:40:06, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:20:41:23, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:20:44:09, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:20:48:14, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:20:50:10, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:20:52:08, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:20:52:09, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:20:58:14, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:23:09:04, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:23:16:21, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:23:17:04, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:23:19:06, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:23:21:09, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:23:22:15, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:23:25:23, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:23:29:04, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:23:30:15, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:23:31:13, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:23:36:05, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:23:37:03, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:23:39:09, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:23:41:17, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:23:44:16, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:23:49:04, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:23:53:06, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:23:56:17, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:24:02:03, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:24:03:04, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:24:07:03, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:24:10:19, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:24:14:04, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:24:15:16, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:24:16:18, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:24:52:18, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:24:58:16, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:25:08:00, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:25:09:06, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:25:12:12, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:25:12:14, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:25:15:13, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:25:16:04, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:25:19:02, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:25:23:00, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:25:25:19, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:25:26:13, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:25:30:10, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:25:31:00, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:25:39:19, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:25:41:15, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:25:43:20, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:25:47:02, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:25:48:02, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:25:51:16, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:25:54:24, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:25:58:22, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:26:01:12, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:26:04:13, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:26:57:23, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:26:59:06, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:27:02:13, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:27:02:21, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:27:04:12, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:27:07:00, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:27:09:12, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:27:11:04, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:27:12:08, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:27:12:19, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:27:17:12, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:27:25:19, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:27:30:13, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:27:33:05, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:27:39:11, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:27:40:09, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:27:44:20, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:27:44:22, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:27:45:20, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:27:47:08, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:27:50:09, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:28:07:06, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:28:13:04, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:28:18:21, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:28:23:23, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:28:29:24, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:28:30:10, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:28:33:09, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:28:33:24, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:28:35:21, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:28:35:23, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:28:40:19, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:28:42:03, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:28:48:19, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:28:53:22, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:28:55:06, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:28:59:12, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:29:12:04, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:29:12:21, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:29:14:11, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:29:14:19, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:29:24:06, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:29:28:11, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:29:29:19, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:29:29:20, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:29:35:03, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:29:36:02, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:29:36:05, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:29:37:18, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:29:39:05, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:29:41:05, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:29:46:01, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:29:47:00, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:29:49:23, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:29:56:21, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:29:57:24, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:30:01:11, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:30:02:01, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:30:04:16, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:30:06:19, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:30:14:19, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:30:20:11, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:31:45:01, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:31:48:00, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:31:52:08, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:31:59:00, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:32:03:11, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:32:09:10, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:32:10:05, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:32:12:18, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:32:18:04, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:32:22:02, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:32:22:16, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:32:23:06, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:32:26:14, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:32:26:15, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:32:39:12, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:32:41:08, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:32:44:01, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:32:51:01, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:32:51:14, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:32:51:21, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:32:58:04, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:33:05:02, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:33:08:17, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:33:10:09, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:33:10:13, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:33:14:05, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:33:14:08, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:33:19:14, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:33:21:09, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:33:25:06, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:33:28:01, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:33:29:13, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:33:30:00, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:33:35:18, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:33:35:20, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:33:37:09, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:33:39:03, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:33:41:23, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.
+Problema de conversión:
+	Secuencia <Reels - Secuencia Reunión Copiar 01> en 00:33:46:05, pista de vídeo 1: Se ha omitido el elemento de pista <Reunión> porque las secuencias multicámara no son compatibles con la exportación de XML de FCP.

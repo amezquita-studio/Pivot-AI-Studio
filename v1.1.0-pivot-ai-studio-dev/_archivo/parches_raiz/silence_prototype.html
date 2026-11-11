@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prototipo - Eliminar Silencios</title>
+    <style>
+        body {
+            background-color: #0d0d0f;
+            color: #d4d4d4;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        /* Contenedor Principal */
+        .editor-container {
+            background-color: #1a1a22;
+            border-radius: 24px;
+            width: 800px;
+            height: 400px;
+            position: relative;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            padding: 20px;
+            box-sizing: border-box;
+            user-select: none;
+            overflow: hidden;
+        }
+
+        /* Eje Y (Decibelios) */
+        .y-axis {
+            position: absolute;
+            right: 20px;
+            top: 40px;
+            bottom: 40px;
+            width: 40px;
+            font-size: 14px;
+            color: #ffffff;
+            font-weight: 500;
+        }
+
+        .y-axis span {
+            position: absolute;
+            right: 0;
+            transform: translateY(50%); /* Centra el texto en la coordenada exacta */
+        }
+        
+        .y-axis span::before {
+            content: '';
+            position: absolute;
+            right: 35px;
+            top: 50%;
+            width: 10px;
+            height: 1px;
+            background-color: rgba(255,255,255,0.2);
+        }
+
+        /* Gráfica de Forma de Onda (Waveform) */
+        .waveform {
+            position: absolute;
+            left: 40px;
+            right: 80px;
+            bottom: 40px;
+            height: 320px;
+            display: flex;
+            align-items: flex-end;
+            gap: 4px;
+        }
+
+        .bar {
+            flex: 1;
+            background-color: #555566;
+            border-radius: 4px 4px 0 0;
+            min-height: 5px;
+            transition: height 0.2s ease;
+        }
+
+        /* Bloque de Silencio a Eliminar (Fondo Rojo/Morado) */
+        .silence-block {
+            position: absolute;
+            top: 40px;
+            bottom: 40px;
+            right: 80px; /* Anclado a la derecha del contenedor total */
+            background-color: rgba(147, 51, 234, 0.2); /* Púrpura oscuro semitransparente */
+            border-left: 2px solid rgba(147, 51, 234, 0.8);
+            border-radius: 0 8px 8px 0;
+            z-index: 1;
+        }
+
+        /* Barra Horizontal de Umbral DB */
+        .db-line {
+            position: absolute;
+            left: 40px;
+            right: 80px;
+            height: 4px;
+            margin-bottom: -2px; /* Para que su centro sea exactamente el pixel de bottom */
+            background: linear-gradient(90deg, #7a3ef8, #00f2fe);
+            border-radius: 2px;
+            cursor: ns-resize;
+            z-index: 10;
+        }
+
+        /* Contenedor Flotante (Contador arriba del controlador) */
+        .tooltip {
+            position: absolute;
+            top: -36px;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: #000;
+            color: #fff;
+            padding: 4px 10px;
+            border-radius: 12px;
+            font-size: 12px;
+            font-weight: bold;
+            pointer-events: none;
+            white-space: nowrap;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.5);
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        /* Controlador Circular Base */
+        .handle {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-weight: bold;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+            cursor: pointer;
+            z-index: 15;
+            transition: transform 0.1s;
+        }
+        
+        .handle:hover {
+            transform: translateY(-50%) scale(1.1);
+        }
+
+        /* Controlador de DB (Derecha) */
+        .db-handle {
+            right: 0;
+            background-color: #7a3ef8;
+            transform: translate(50%, -50%);
+            cursor: ns-resize;
+        }
+        
+        .db-handle:hover {
+            transform: translate(50%, -50%) scale(1.1);
+        }
+
+        /* Controladores de Espacio Intermedio (Min Silence) */
+        .min-silence-group {
+            position: absolute;
+            left: 20%;
+            height: 100%;
+            width: 150px; /* Dinámico en JS */
+            display: flex;
+            align-items: center;
+            z-index: 12;
+        }
+
+        .min-silence-line {
+            position: absolute;
+            left: 14px;
+            right: 14px;
+            height: 4px;
+            background-color: #7a3ef8;
+            box-shadow: 0 0 10px rgba(122, 62, 248, 0.5);
+        }
+
+        .min-handle {
+            position: absolute;
+            width: 16px;
+            height: 32px;
+            background-color: #7a3ef8;
+            cursor: ew-resize;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            transition: transform 0.1s;
+        }
+        
+        .min-handle:hover {
+            transform: scale(1.1);
+        }
+
+        .min-handle.left {
+            left: 0;
+            border-radius: 16px 0 0 16px;
+        }
+
+        .min-handle.right {
+            right: 0;
+            border-radius: 0 16px 16px 0;
+        }
+
+        /* Controlador FPS (Padding) */
+        .fps-handle {
+            position: absolute;
+            left: 60%;
+            background-color: #00f2fe;
+            transform: translate(-50%, -50%);
+            cursor: ew-resize;
+        }
+        
+        .fps-handle:hover {
+            transform: translate(-50%, -50%) scale(1.1);
+        }
+
+        /* Títulos e Información */
+        .info-panel {
+            position: absolute;
+            top: 20px;
+            left: 40px;
+            font-size: 18px;
+            font-weight: bold;
+            z-index: 20;
+        }
+
+        .info-desc {
+            font-size: 12px;
+            color: #888;
+            font-weight: normal;
+            margin-top: 4px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="editor-container" id="editor">
+        
+        <div class="info-panel">
+            Ajuste de Silencios IA
+            <div class="info-desc">Arrastra la línea horizontal (Umbral DB) y los controladores azules (FPS / Tiempo Mínimo).</div>
+        </div>
+
+        <div class="y-axis">
+            <span style="bottom: 100%;">0</span>
+            <span style="bottom: 83.333%;"> -10</span>
+            <span style="bottom: 66.666%;"> -20</span>
+            <span style="bottom: 50%;"> -30</span>
+            <span style="bottom: 33.333%;"> -40</span>
+            <span style="bottom: 16.666%;"> -50</span>
+            <span style="bottom: 0%;"> -60</span>
+        </div>
+
+        <!-- Forma de onda simulada -->
+        <div class="waveform" id="waveform"></div>
+
+        <!-- Bloque de silencio simulado (Anclado a FPS) -->
+        <div class="silence-block" id="silence-block"></div>
+
+        <!-- Línea de Umbral de Decibelios -->
+        <div class="db-line" id="db-line">
+            
+            <!-- Grupo Tiempo Mínimo -->
+            <div class="min-silence-group" id="min-group">
+                <div class="min-silence-line"></div>
+                <div class="min-handle left" id="min-left">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M15 18l-6-6 6-6"/></svg>
+                </div>
+                <div class="min-handle right" id="min-right">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M9 18l6-6-6-6"/></svg>
+                </div>
+                <div class="tooltip" id="min-tooltip">0.5s</div>
+            </div>
+
+            <!-- Controlador FPS -->
+            <div class="handle fps-handle" id="fps-handle">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M9 18l6-6-6-6"/></svg>
+                <div class="tooltip" id="fps-tooltip">5fps</div>
+            </div>
+
+            <!-- Controlador DB -->
+            <div class="handle db-handle" id="db-handle">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M7 15l5 5 5-5M7 9l5-5 5 5"/></svg>
+                <div class="tooltip" id="db-tooltip">-36db</div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script>
+        // --- Generar Forma de Onda Falsa ---
+        const waveform = document.getElementById('waveform');
+        const numBars = 60;
+        
+        // Simular alturas (escalado para ajustarse a 320px de alto aprox)
+        const pattern = [
+            20, 30, 40, 160, 240, 300, 180, 160, 40, 30, 
+            10, 16, 10, 40, 200, 280, 260, 80, 20, 10, 
+            10, 10, 10, 10, 10, 10, 10, 10, 10, 10, // ZONA DE SILENCIO
+            10, 10, 10, 10, 10, 10, 10, 10, 10, 10, // ZONA DE SILENCIO
+            30, 60, 80, 90, 40, 20, 10, 10, 10, 20,
+            120, 180, 160, 40, 30, 20, 10, 10, 16, 20
+        ];
+
+        for (let i = 0; i < numBars; i++) {
+            const bar = document.createElement('div');
+            bar.className = 'bar';
+            bar.style.height = (pattern[i] || 10) + 'px';
+            waveform.appendChild(bar);
+        }
+
+        // --- Lógica de Arrastre (Drag) ---
+        const editor = document.getElementById('editor');
+        const dbLine = document.getElementById('db-line');
+        const dbTooltip = document.getElementById('db-tooltip');
+        
+        const fpsHandle = document.getElementById('fps-handle');
+        const fpsTooltip = document.getElementById('fps-tooltip');
+        
+        const minGroup = document.getElementById('min-group');
+        const minLeft = document.getElementById('min-left');
+        const minRight = document.getElementById('min-right');
+        const minTooltip = document.getElementById('min-tooltip');
+
+        const silenceBlock = document.getElementById('silence-block');
+
+        // Variables de estado
+        let state = {
+            dbPos: 120,    // Posición Y de la línea (desde abajo)
+            fpsPos: 350,   // Posición X del controlador FPS (relativo a la línea)
+            minWidth: 100, // Ancho del controlador de silencio mínimo
+            minPos: 80     // Posición X del grupo de silencio mínimo
+        };
+
+        let draggingObj = null;
+        let startY = 0, startX = 0;
+        let startVal = 0, startWidth = 0;
+
+        function updateUI() {
+            // Línea DB (movimiento vertical)
+            dbLine.style.bottom = state.dbPos + 'px';
+            
+            // Altura total disponible para drag es aprox 320px
+            let dbValue = -60 + (state.dbPos / 320) * 60;
+            if (dbValue > 0) dbValue = 0;
+            if (dbValue < -60) dbValue = -60;
+            dbTooltip.textContent = Math.round(dbValue) + 'db';
+
+            // Controlador FPS (movimiento horizontal)
+            fpsHandle.style.left = state.fpsPos + 'px';
+            
+            // Ancho total de drag es aprox 680px
+            let fpsValue = (state.fpsPos / 680) * 30;
+            if (fpsValue < 0) fpsValue = 0;
+            if (fpsValue > 30) fpsValue = 30;
+            fpsTooltip.textContent = Math.round(fpsValue) + 'fps';
+
+            // Grupo Silencio Mínimo
+            minGroup.style.left = state.minPos + 'px';
+            minGroup.style.width = state.minWidth + 'px';
+            
+            let secValue = (state.minWidth / 200) * 2.0;
+            minTooltip.textContent = secValue.toFixed(1) + 's';
+
+            // Bloque de Silencio
+            // Se ancla el borde izquierdo exactamente al controlador FPS
+            silenceBlock.style.left = (40 + state.fpsPos) + 'px';
+        }
+
+        // --- Eventos DB Line ---
+        dbLine.addEventListener('mousedown', (e) => {
+            if (e.target !== dbLine && !e.target.closest('#db-handle')) return;
+            draggingObj = 'db';
+            startY = e.clientY;
+            startVal = state.dbPos;
+        });
+
+        // --- Eventos FPS Handle ---
+        fpsHandle.addEventListener('mousedown', (e) => {
+            e.stopPropagation();
+            draggingObj = 'fps';
+            startX = e.clientX;
+            startVal = state.fpsPos;
+        });
+
+        // --- Eventos Min Silence ---
+        minGroup.addEventListener('mousedown', (e) => {
+            e.stopPropagation();
+            if (e.target.closest('#min-left')) {
+                draggingObj = 'min-left';
+            } else if (e.target.closest('#min-right')) {
+                draggingObj = 'min-right';
+            } else {
+                draggingObj = 'min-move';
+            }
+            startX = e.clientX;
+            startVal = state.minPos;
+            startWidth = state.minWidth;
+        });
+
+        // --- Mouse Move / Up Global ---
+        document.addEventListener('mousemove', (e) => {
+            if (!draggingObj) return;
+
+            if (draggingObj === 'db') {
+                let deltaY = startY - e.clientY;
+                let newPos = startVal + deltaY;
+                if (newPos < 0) newPos = 0;
+                if (newPos > 320) newPos = 320;
+                state.dbPos = newPos;
+            } 
+            else if (draggingObj === 'fps') {
+                let deltaX = e.clientX - startX;
+                let newPos = startVal + deltaX;
+                if (newPos < 0) newPos = 0;
+                if (newPos > 680) newPos = 680; // max width
+                state.fpsPos = newPos;
+            }
+            else if (draggingObj === 'min-move') {
+                let deltaX = e.clientX - startX;
+                let newPos = startVal + deltaX;
+                state.minPos = newPos;
+            }
+            else if (draggingObj === 'min-right') {
+                let deltaX = e.clientX - startX;
+                let newWidth = startWidth + deltaX;
+                if (newWidth < 20) newWidth = 20;
+                state.minWidth = newWidth;
+            }
+            else if (draggingObj === 'min-left') {
+                let deltaX = e.clientX - startX;
+                let newWidth = startWidth - deltaX;
+                let newPos = startVal + deltaX;
+                if (newWidth >= 20) {
+                    state.minWidth = newWidth;
+                    state.minPos = newPos;
+                }
+            }
+
+            updateUI();
+        });
+
+        document.addEventListener('mouseup', () => {
+            draggingObj = null;
+        });
+
+        // Inicializar
+        updateUI();
+
+    </script>
+</body>
+</html>

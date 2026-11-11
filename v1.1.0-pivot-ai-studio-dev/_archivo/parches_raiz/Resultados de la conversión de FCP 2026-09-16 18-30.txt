@@ -1,0 +1,6 @@
+Problema de conversión:
+	Secuencia <Reels - Secuencia 01> en , pista de audio 1: Efecto <7f446972-835b-422e-a8a3-d64028839ba2> del clip <audio-esv2-50p-bg-10p-music-m.mp3> no convertido.
+Problema de conversión:
+	Secuencia <Reels - Secuencia 01> en , pista de audio 1: Efecto <7f446972-835b-422e-a8a3-d64028839ba2> del clip <riverside_edit_04 - linkedin webinar_jobgether.mp4> no convertido.
+Problema de conversión:
+	Secuencia <Reels - Secuencia 01> en , pista de audio 1: Efecto <Internal Channel Volume Stereo> del clip <audio-esv2-50p-bg-10p-music-m.mp3> no convertido.

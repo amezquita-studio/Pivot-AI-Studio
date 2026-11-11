@@ -1,0 +1,41 @@
+            <!-- Tab: Buscador (v1.1.0) -->
+            <div class="tab-content active" id="content-search">
+                <form class="sx-searchbar" id="sx-form" autocomplete="off">
+                    <svg class="sx-search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                    <input type="text" id="stock-search-input" placeholder="Busca videos, fotos, iconos o sonidos (ej: ciudad de noche)" aria-label="Buscar recursos">
+                    <button type="submit" class="sx-go" id="do-search-btn">Buscar</button>
+                </form>
+
+                <div class="sx-providers" id="sx-providers" role="tablist" aria-label="Galería"></div>
+                <div class="sx-types" id="sx-types" role="tablist" aria-label="Tipo de recurso"></div>
+
+                <div class="sx-filters">
+                    <label class="sx-select" id="sx-orientation-wrap">
+                        <span>Formato</span>
+                        <select id="sx-orientation">
+                            <option value="">Todos</option>
+                            <option value="landscape">Horizontal</option>
+                            <option value="portrait">Vertical</option>
+                            <option value="square">Cuadrado</option>
+                        </select>
+                    </label>
+                    <label class="sx-select" id="sx-license-wrap">
+                        <span>Licencia</span>
+                        <select id="sx-license">
+                            <option value="">Todas</option>
+                            <option value="free">Gratis</option>
+                            <option value="premium">Premium</option>
+                        </select>
+                    </label>
+                    <span class="sx-count" id="sx-count"></span>
+                </div>
+
+                <div class="results-grid sx-grid" id="search-results-grid">
+                    <div class="sx-empty">Elige una galería y escribe qué buscas.</div>
+                </div>
+                <div class="sx-more-wrap">
+                    <button class="load-more-btn" id="load-more-btn" style="display:none;">Cargar más</button>
+                </div>
+                <div class="sx-attrib" id="sx-attrib"></div>
+            </div>
+

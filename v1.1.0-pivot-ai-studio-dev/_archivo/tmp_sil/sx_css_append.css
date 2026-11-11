@@ -1,0 +1,14 @@
+
+
+/* ========== Estructura IA v2 (v1.1.0) ========== */
+.sx2-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(96px, 1fr)); gap: 8px; }
+.sx2-stat { background: #110e17; border: 1px solid #28213b; border-radius: 8px; padding: 8px 10px; display: flex; flex-direction: column; gap: 2px; }
+.sx2-stat b { font-size: 15px; color: #f0eaff; font-variant-numeric: tabular-nums; }
+.sx2-stat span { font-size: 10px; color: #8a82a0; }
+.sx2-sec { background: #110e17; border: 1px solid #28213b; border-radius: 8px; padding: 8px 10px; }
+.sx2-sec + .sx2-sec { margin-top: 6px; }
+.sx2-sec summary { display: flex; align-items: center; gap: 8px; cursor: pointer; list-style: none; font-size: 13px; color: #e2d8ff; }
+.sx2-sec summary::-webkit-details-marker { display: none; }
+.sx2-sec summary .kit-meta { margin-left: auto; }
+.sx2-text { font-size: 12px; color: #b9b1cc; line-height: 1.5; margin-top: 8px; white-space: pre-wrap; max-height: 220px; overflow-y: auto; }
+.sx2-removed .st-marker { margin-top: 6px; background: #151219; }

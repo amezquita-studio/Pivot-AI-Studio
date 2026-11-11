@@ -1,0 +1,83 @@
+                    <!-- v1.1.0: Widget de YouTube (pastilla) -->
+                    <div id="yt-inline-stats" class="yt2-pill" role="button" tabindex="0" aria-haspopup="dialog" title="Tu canal de YouTube" style="display: none;">
+                        <img id="yt-channel-thumb" class="yt2-pill-avatar" src="" alt="">
+                        <span id="yt-channel-name" class="yt2-pill-name">Cargando...</span>
+                        <span class="yt2-pill-stat" title="Suscriptores">👥 <b id="yt-subs-count">-</b></span>
+                        <span class="yt2-pill-trend" id="yt-pill-trend"></span>
+                        <span id="yt-vids-count" hidden></span>
+                    </div>
+
+                    <!-- v1.1.0: Panel de YouTube -->
+                    <div id="yt-dashboard-popup" class="yt2-pop" role="dialog" aria-label="Panel de tu canal de YouTube" style="display: none;">
+                        <div class="yt2-head">
+                            <img id="dash-yt-thumb" class="yt2-avatar" src="" alt="">
+                            <div class="yt2-head-txt">
+                                <div id="dash-yt-name" class="yt2-name">Tu canal</div>
+                                <div id="dash-yt-handle" class="yt2-handle"></div>
+                            </div>
+                            <div class="yt2-head-actions">
+                                <button type="button" class="yt2-icon" id="yt2-open" title="Abrir el canal en YouTube">↗</button>
+                                <button type="button" class="yt2-icon" id="yt2-refresh" title="Actualizar datos">⟳</button>
+                                <button type="button" class="yt2-icon" id="yt2-close" title="Cerrar">✕</button>
+                            </div>
+                        </div>
+
+                        <div class="yt2-kpis">
+                            <div class="yt2-kpi"><span>Suscriptores</span><b id="dash-yt-subs">-</b></div>
+                            <div class="yt2-kpi"><span>Vistas totales</span><b id="dash-yt-views">-</b></div>
+                            <div class="yt2-kpi"><span>Videos</span><b id="dash-yt-vids">-</b></div>
+                        </div>
+
+                        <div id="dash-yt-auth-container" class="yt2-connect">
+                            <div class="yt2-connect-txt"><b>Conecta YouTube Analytics</b><span>Para ver tus últimos 28 días, tendencia, audiencia, tráfico y tus videos recientes.</span></div>
+                            <button type="button" id="dash-auth-btn" class="yt2-btn primary">Conectar</button>
+                            <div class="yt2-msg" id="yt2-auth-msg"></div>
+                        </div>
+
+                        <div id="dash-yt-analytics" style="display: none;">
+                            <div class="yt2-tabs" role="tablist">
+                                <button type="button" class="active" data-yt-tab="resumen" role="tab">Resumen</button>
+                                <button type="button" data-yt-tab="contenido" role="tab">Contenido</button>
+                                <button type="button" data-yt-tab="audiencia" role="tab">Audiencia</button>
+                            </div>
+
+                            <div class="yt2-panel" data-yt-panel="resumen">
+                                <div class="yt2-title">Últimos 28 días <span>comparado con los 28 anteriores</span></div>
+                                <div class="yt2-grid" id="yt2-kpi28"></div>
+                                <div class="yt2-chart-card">
+                                    <div class="yt2-chart-head"><span>Vistas por día</span><span id="yt2-chart-range"></span></div>
+                                    <svg id="yt2-chart" viewBox="0 0 300 90" preserveAspectRatio="none" aria-label="Vistas diarias de los últimos 28 días"></svg>
+                                </div>
+                                <div class="yt2-title">Último año</div>
+                                <div class="yt2-grid" id="yt2-kpi365"></div>
+                            </div>
+
+                            <div class="yt2-panel" data-yt-panel="contenido" hidden>
+                                <div class="yt2-title">Últimas publicaciones</div>
+                                <div id="yt2-recent" class="yt2-list"></div>
+                                <div class="yt2-title">Tipo de contenido <span>últimas 50 publicaciones</span></div>
+                                <div id="yt2-mix"></div>
+                                <div class="yt2-title">Videos que más suscriptores trajeron <span>último año</span></div>
+                                <div id="dash-top-videos" class="yt2-list"></div>
+                            </div>
+
+                            <div class="yt2-panel" data-yt-panel="audiencia" hidden>
+                                <div class="yt2-title">Quién te ve <span>último año</span></div>
+                                <div id="yt2-subs-split"></div>
+                                <div class="yt2-title">Edad</div>
+                                <div id="dash-age-groups"></div>
+                                <div class="yt2-title">Países</div>
+                                <div id="dash-countries-list"></div>
+                                <div class="yt2-title">Cómo te encuentran</div>
+                                <div id="dash-traffic-sources"></div>
+                                <div class="yt2-title">Dispositivos</div>
+                                <div id="dash-devices"></div>
+                            </div>
+                            <div class="yt2-updated" id="yt2-updated"></div>
+                        </div>
+
+                        <div class="yt2-actions">
+                            <button type="button" id="dash-analyze-btn" class="yt2-btn red">📊 Estrategia para mi video</button>
+                            <button type="button" id="dash-ideas-btn" class="yt2-btn">💡 Ideas de nicho</button>
+                        </div>
+                    </div>

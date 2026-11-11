@@ -1,0 +1,1 @@
+[["    thr = noise + 0.40 * max(speech - noise, 6.0)\n    return {\"threshold\": round(max(-55.0, min(-25.0, thr)), 1), \"noise\": round(noise, 1), \"speech\": round(speech, 1), \"auto\": True}", "    return {\"threshold\": threshold_from_levels(noise, speech), \"noise\": round(noise, 1), \"speech\": round(speech, 1), \"auto\": True}"]]

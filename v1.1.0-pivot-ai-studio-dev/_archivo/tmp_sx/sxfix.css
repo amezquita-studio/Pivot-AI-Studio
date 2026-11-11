@@ -1,0 +1,10 @@
+
+
+/* ====== v1.1.0: Galerías con muchos resultados ======
+   Con muchos resultados la cuadrícula aplastaba las tarjetas (solo se veía el texto).
+   Cada fila toma la altura completa de su tarjeta y la lista se desplaza; "Cargar más" agrega la siguiente página. */
+.sx-grid { grid-auto-rows: max-content; align-content: start; overscroll-behavior: contain; }
+.sx-card { min-height: max-content; }
+.sx-media { flex: none; height: 0; padding-top: 62.5%; aspect-ratio: auto; }
+.sx-card.audio .sx-media { padding-top: 0; flex: none; }
+.sx-meta { flex: none; }

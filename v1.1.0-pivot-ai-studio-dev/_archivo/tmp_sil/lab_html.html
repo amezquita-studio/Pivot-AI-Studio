@@ -1,0 +1,28 @@
+            <!-- Panel Flotante del Laboratorio IA (v1.1.0: rediseño, iconos propios, más controles) -->
+            <div id="lab-panel" class="lab2" style="display: none;">
+                <div class="lab2-head">
+                    <div class="lab2-title"><span class="lab2-flask"></span><b>Laboratorio IA</b><span class="lab2-summary" id="lab2-summary">Todo en automático</span></div>
+                    <div class="lab2-actions">
+                        <button type="button" class="lab2-chip on" id="lab2-enhance" title="La IA convierte tu idea en un prompt profesional con los ajustes elegidos">🎬 Director IA</button>
+                        <div class="lab2-var" id="lab2-var" title="Cuántas imágenes generar">
+                            <span>Variaciones</span>
+                            <button type="button" data-v="1" class="on">1</button><button type="button" data-v="2">2</button><button type="button" data-v="3">3</button><button type="button" data-v="4">4</button>
+                        </div>
+                        <button type="button" class="lab2-chip" id="lab2-ref-btn" title="Sube una imagen para mantener personaje o estilo, o para animarla">🖼️ Referencia</button>
+                        <button type="button" class="lab2-iconbtn" id="lab2-reset" title="Volver todo a automático">↺</button>
+                    </div>
+                </div>
+                <div class="lab2-ref" id="lab2-ref" style="display: none;">
+                    <img id="lab2-ref-img" alt="">
+                    <div class="lab2-ref-info">
+                        <b id="lab2-ref-name">imagen</b>
+                        <div class="lab2-ref-modes" id="lab2-ref-modes">
+                            <button type="button" data-v="estilo" class="on">Mismo personaje o estilo</button>
+                            <button type="button" data-v="animar">Animar en video</button>
+                        </div>
+                    </div>
+                    <button type="button" class="lab2-iconbtn" id="lab2-ref-x" title="Quitar referencia">✕</button>
+                </div>
+                <div class="lab2-wheels" id="lab2-wheels"></div>
+            </div>
+

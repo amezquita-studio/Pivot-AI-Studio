@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Capa_2" data-name="Capa 2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 346.88 346.75">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #3f3f3f;
+      }
+
+      .cls-2 {
+        fill: url(#Degradado_sin_nombre_55);
+      }
+    </style>
+    <linearGradient id="Degradado_sin_nombre_55" data-name="Degradado sin nombre 55" x1="129.69" y1="32.88" x2="357.66" y2="260.86" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#00f1fe"/>
+      <stop offset="1" stop-color="#7544f8"/>
+    </linearGradient>
+  </defs>
+  <g id="triangulated">
+    <g>
+      <path class="cls-2" d="M275.69,0c39.31,0,71.18,31.87,71.18,71.18v196.75c0,21.46-8.7,42.91-26.09,58.63-29.79,26.91-75.86,26.91-105.65,0-17.39-15.71-26.09-37.17-26.09-58.63V78.91c0-28.18-10.75-56.36-32.25-77.88-.36-.36-.71-.69-1.07-1.03h119.97Z"/>
+      <circle class="cls-1" cx="78.91" cy="78.92" r="78.91"/>
+    </g>
+  </g>
+</svg>

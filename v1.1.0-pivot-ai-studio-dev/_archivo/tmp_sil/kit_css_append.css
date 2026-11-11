@@ -1,0 +1,32 @@
+
+
+/* ========== Kit de Publicación v1.1.0 ========== */
+.kit-card { max-width: 640px; }
+.kit-head-actions { display: flex; align-items: center; gap: 6px; }
+.kit-meta { font-size: 11px; font-weight: normal; color: #8a82a0; }
+.kit-summary { font-size: 13px; color: #d1cbdc; line-height: 1.5; }
+.kit-variants { display: flex; flex-direction: column; gap: 6px; }
+.kit-variant { display: flex; align-items: center; gap: 8px; background: #110e17; border: 1px solid #28213b; border-radius: 8px;
+    padding: 8px 10px; cursor: pointer; }
+.kit-variant:hover { border-color: #4a3b73; }
+.kit-variant.on { border-color: #7a3ef8; background: #1a1428; }
+.kit-dot { width: 10px; height: 10px; border-radius: 50%; border: 2px solid #4a3b73; flex: none; }
+.kit-variant.on .kit-dot { background: #a78bfa; border-color: #a78bfa; }
+.kit-variant-text { flex: 1; min-width: 0; font-size: 13px; color: #e2d8ff; line-height: 1.4; word-break: break-word; }
+.kit-count { font-size: 10px; color: #7f7896; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.kit-count.over { color: #ff6b6b; font-weight: 600; }
+.kit-note { font-size: 12px; color: #c9a86a; background: #1d1a12; border: 1px solid #3b3220; border-radius: 8px; padding: 8px 10px; line-height: 1.45; }
+.kit-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.kit-chip { font-size: 12px; color: #d9d0ff; background: #221b35; border: 1px solid #3a2e5c; border-radius: 12px; padding: 3px 9px; }
+.kit-clip { display: flex; gap: 10px; align-items: flex-start; background: #110e17; border: 1px solid #28213b; border-radius: 8px; padding: 8px 10px; }
+.kit-clip-time { font-size: 11px; color: #00c6fe; font-variant-numeric: tabular-nums; white-space: nowrap; padding-top: 2px; }
+.kit-clip-text { font-size: 13px; color: #e2d8ff; line-height: 1.4; min-width: 0; }
+.kit-clip-why { font-size: 12px; color: #9085a6; margin-top: 2px; }
+.kit-foot { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+.kit-path { font-size: 11px; color: #7f7896; word-break: break-all; flex: 1; min-width: 0; }
+.kit-file-btn { background: #1c1c22; color: #c8c8d0; border: 1px dashed #4a4a58; border-radius: 10px; padding: 9px 12px; font-size: 12px; cursor: pointer; text-align: left; }
+.kit-file-btn:hover { border-color: #7a3ef8; }
+.rl-multi button { flex: 0 1 auto; }
+.rl-warn { animation: kitShake 0.4s; }
+@keyframes kitShake { 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
+.kit-card .content-section-content { max-height: 240px; overflow-y: auto; }

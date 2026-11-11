@@ -1,0 +1,16 @@
+python-dotenv
+openai
+google-genai
+anthropic
+httpx
+requests
+pillow
+rembg
+pyannote.audio
+torch
+torchaudio
+numpy
+mcp
+openai-whisper
+google-auth-oauthlib
+moviepy

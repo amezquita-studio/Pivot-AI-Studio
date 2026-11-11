@@ -1,0 +1,23 @@
+
+
+/* ========== Multicámara IA v1.1.0 ========== */
+.mc-map-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.mc-refresh { background: none; border: none; color: #a98bff; font-size: 11px; cursor: pointer; padding: 0; font-family: inherit; }
+.mc-refresh:hover { color: #c9b6ff; }
+.mc-map { display: flex; flex-direction: column; gap: 6px; }
+.mc-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; align-items: center; background: #16161b;
+    border: 1px solid #26262e; border-radius: 10px; padding: 7px 10px; }
+.mc-row-name { font-size: 12px; color: #e6e6ec; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.mc-row-name small { color: #777784; margin-left: 4px; }
+.mc-row select { padding: 6px 9px !important; font-size: 12px !important; }
+.mc-cams { display: flex; flex-wrap: wrap; gap: 6px; }
+.mc-cams button { flex: 0 1 auto; }
+.mc-empty { font-size: 12px; color: #c9a86a; background: #1d1a12; border: 1px solid #3b3220; border-radius: 8px; padding: 8px 10px; line-height: 1.45; }
+.mc-bars { display: flex; flex-direction: column; gap: 6px; }
+.mc-bar { display: grid; grid-template-columns: 150px 1fr 76px; gap: 8px; align-items: center; font-size: 12px; color: #d1cbdc; }
+.mc-bar-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.mc-bar-track { height: 8px; border-radius: 4px; background: #221b35; overflow: hidden; }
+.mc-bar-fill { height: 100%; border-radius: 4px; background: linear-gradient(90deg, #7a3ef8, #00c6fe); }
+.mc-bar-val { text-align: right; color: #9085a6; font-variant-numeric: tabular-nums; }
+.mc-cuts { display: flex; flex-wrap: wrap; gap: 4px; }
+.mc-cut { font-size: 11px; color: #c8c0dc; background: #110e17; border: 1px solid #28213b; border-radius: 6px; padding: 2px 6px; font-variant-numeric: tabular-nums; }

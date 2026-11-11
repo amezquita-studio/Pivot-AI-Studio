@@ -1,0 +1,33 @@
+
+
+/* ========== Estrategia IA v1.1.0 ========== */
+.st-modes { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 8px; }
+.st-mode { display: flex; flex-direction: column; gap: 4px; text-align: left; background: #1c1c22; border: 1px solid #2c2c35;
+    border-radius: 12px; padding: 10px 12px; color: #c8c8d0; cursor: pointer; font-family: inherit; }
+.st-mode b { font-size: 13px; color: #eee; }
+.st-mode span { font-size: 11px; color: #8a8a98; line-height: 1.35; }
+.st-mode:hover { border-color: #4a4a58; }
+.st-mode.on { border-color: #7a3ef8; background: linear-gradient(135deg, rgba(122, 62, 248, 0.22), rgba(0, 198, 254, 0.12)); }
+.st-yt-hint.warn { color: #e0b25a; }
+.st-sub { padding: 0; }
+.st-list { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: #d1cbdc; line-height: 1.45; }
+.st-list.good li::marker { color: #4ade80; }
+.st-list.bad li::marker { color: #ff6b6b; }
+.st-marker { display: flex; gap: 10px; align-items: flex-start; background: #110e17; border: 1px solid #28213b; border-radius: 8px; padding: 8px 10px; }
+.st-time { background: #1d2a36; color: #00c6fe; border: 1px solid #23465c; border-radius: 6px; padding: 3px 7px; font-size: 11px;
+    font-variant-numeric: tabular-nums; cursor: pointer; flex: none; font-family: inherit; }
+.st-time:hover { background: #23465c; }
+.st-marker-text { font-size: 13px; color: #e2d8ff; line-height: 1.4; min-width: 0; flex: 1; }
+.st-marker-top { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.st-badge { font-size: 10px; border-radius: 10px; padding: 2px 8px; border: 1px solid; white-space: nowrap; }
+.st-c0 { color: #4ade80; border-color: #1f5c38; } .st-c1 { color: #ff6b6b; border-color: #5c2424; }
+.st-c2 { color: #c4a5ff; border-color: #43306e; } .st-c3 { color: #ffa94d; border-color: #5c3a14; }
+.st-c4 { color: #ffd43b; border-color: #5c4d14; } .st-c5 { color: #e5e5e5; border-color: #4a4a4a; }
+.st-c6 { color: #74c0fc; border-color: #1d3d5c; } .st-c7 { color: #66d9e8; border-color: #17505a; }
+.st-score { display: flex; align-items: center; gap: 14px; }
+.st-score-num { font-size: 30px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.st-score-num.good { color: #4ade80; } .st-score-num.mid { color: #ffd43b; } .st-score-num.bad { color: #ff6b6b; }
+.st-score-txt { font-size: 14px; color: #e2d8ff; line-height: 1.4; }
+.st-idea { display: flex; flex-direction: column; gap: 6px; background: #110e17; border: 1px solid #28213b; border-radius: 10px; padding: 10px 12px; }
+.st-idea .st-marker-top .content-copy-btn { margin-left: auto; }
+.st-idea-title { font-size: 14px; font-weight: 600; color: #f0eaff; line-height: 1.35; }

@@ -1,0 +1,26 @@
+# Secretos y datos del usuario (NUNCA al repositorio)
+.env
+config.json
+premiere-mcp-bridge/config.json
+license.json
+yt_tokens.json
+google_oauth_client.json
+*_state.json
+intent_vars.json
+
+# Temporales y generados
+__pycache__/
+*.pyc
+temp*.xml
+cut_sequence.xml
+temp_*.webm
+audio_temp_*
+error.log
+_backups/
+
+# Binarios pesados y builds
+premiere-mcp-bridge/bin/
+premiere-mcp-bridge/node_modules/
+*.exe
+*.zip
+dist/
